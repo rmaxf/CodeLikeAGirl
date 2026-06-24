@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d0710" />
+  <title>Code Like Her · A campaign by DHSN Dresden</title>
+  <meta name="description" content="We turn the next generation into IT girls. Code Like Her is DHSN Dresden's 36-month strategy to lift the share of women in Business Informatics by 30 percent." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;600&display=swap" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a href="#top" class="nav__logo" aria-label="Code Like Her — home">
+      <span class="nav__logo-mark mono" aria-hidden="true">&lt;/&gt;</span>
+      <span class="nav__logo-text">Code <em>Like Her</em></span>
+    </a>
+    <ul class="nav__links" role="list">
+      <li><a href="#story">Story</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="#concept">Concept</a></li>
+      <li><a href="#kpis">KPIs</a></li>
+      <li><a href="#team">Team</a></li>
+    </ul>
+    <a href="#hero" class="btn btn--primary nav__cta">
+      <span>Start the pitch</span>
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </nav>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="hero__stickers" aria-hidden="true">
+        <span class="sticker sticker--1">IT-Girl</span>
+        <span class="sticker sticker--2">she/her/sudo</span>
+        <span class="sticker sticker--3">git push origin equality</span>
+        <span class="sticker sticker--4">404: stereotypes not found</span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="badge reveal">
+          <span class="badge__dot" aria-hidden="true"></span>
+          <span>A campaign by DHSN Dresden · built by Code &amp; Courage</span>
+        </div>
+
+        <h1 class="hero__title reveal">
+          We turn the <span class="grad">next generation</span> into <em>IT girls</em>.
+        </h1>
+
+        <p class="hero__lead reveal">
+          DHSN Dresden aims to raise the share of women in Business Informatics by 30 percent over the next 36 months. Code Like Her is the strategy that gets it done. Data-driven, community-led, no quota rhetoric.
+        </p>
+
+        <div class="hero__ctas reveal">
+          <a href="#concept" class="btn btn--primary">
+            See the concept
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#kpis" class="btn btn--ghost">Impact in numbers</a>
+        </div>
+
+        <div class="hero__stats reveal" role="list">
+          <div class="stat" role="listitem">
+            <div class="stat__value"><span class="counter" data-target="30" data-suffix="%">0%</span></div>
+            <div class="stat__label">Target uplift</div>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat__value"><span class="counter" data-target="36">0</span></div>
+            <div class="stat__label">Months</div>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat__value">€<span class="counter" data-target="200" data-suffix="K">0</span></div>
+            <div class="stat__label">Budget</div>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat__value"><span class="counter" data-target="7">0</span></div>
+            <div class="stat__label">Deliverables</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#story" class="hero__scroll" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ STORY / PROBLEM ============ -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal">Why</span>
+          <h2 class="section__title reveal">15 percent. That is the problem.</h2>
+          <p class="section__lead reveal">
+            At DHSN Dresden, only 15 percent of Business Informatics students are women. That is almost eight points below the German average. This is not a women's problem. It is a university problem.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card reveal">
+            <div class="problem-card__num">01</div>
+            <h3>Stereotypes</h3>
+            <p>Schoolgirls don't see women in tech.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="problem-card__num">02</div>
+            <h3>Job image</h3>
+            <p>Business Informatics sounds like coding alone in a basement.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="problem-card__num">03</div>
+            <h3>Multipliers</h3>
+            <p>Teachers and parents rarely recommend the field to girls.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="problem-card__num">04</div>
+            <h3>Community</h3>
+            <p>The few who do enroll feel like a minority.</p>
+          </article>
+        </div>
+
+        <div class="toc reveal" aria-label="Theory of Change">
+          <div class="toc__label">Theory of Change</div>
+          <ol class="toc__flow" role="list">
+            <li class="toc__step"><span>Intervention</span></li>
+            <li class="toc__arrow" aria-hidden="true">→</li>
+            <li class="toc__step"><span>Awareness</span></li>
+            <li class="toc__arrow" aria-hidden="true">→</li>
+            <li class="toc__step"><span>Attitude</span></li>
+            <li class="toc__arrow" aria-hidden="true">→</li>
+            <li class="toc__step"><span>Behavior</span></li>
+            <li class="toc__arrow" aria-hidden="true">→</li>
+            <li class="toc__step toc__step--goal"><span>Outcome <strong>+30 %</strong></span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ROADMAP ============ -->
+    <section class="section section--roadmap" id="roadmap">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal">Roadmap</span>
+          <h2 class="section__title reveal">Three years. Three phases. <em>One goal.</em></h2>
+        </div>
+
+        <div class="roadmap">
+          <svg class="roadmap__path" viewBox="0 0 400 1600" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="pathGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#c9b8ff" />
+                <stop offset="50%" stop-color="#a78bfa" />
+                <stop offset="100%" stop-color="#7c5cff" />
+              </linearGradient>
+              <filter id="pathGlow" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="6" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <path id="roadmapPath"
+              d="M 200 40
+                 C 200 200, 60 280, 60 440
+                 C 60 600, 340 680, 340 840
+                 C 340 1000, 60 1080, 60 1240
+                 C 60 1380, 200 1460, 200 1560"
+              fill="none"
+              stroke="url(#pathGrad)"
+              stroke-width="3"
+              stroke-linecap="round"
+              filter="url(#pathGlow)"
+            />
+          </svg>
+
+          <ol class="roadmap__stations" role="list">
+            <li class="station station--left reveal" data-station="1">
+              <div class="station__dot" aria-hidden="true"></div>
+              <div class="station__card">
+                <div class="station__when">Today</div>
+                <h3 class="station__title">Status Quo · <span class="grad">15 %</span></h3>
+                <ul class="station__bullets">
+                  <li>15 % share of women (avg. 2023–2025)</li>
+                  <li>0 structured school partnerships</li>
+                  <li>0 active mentors</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="station station--right reveal" data-station="2">
+              <div class="station__dot" aria-hidden="true"></div>
+              <div class="station__card">
+                <div class="station__when">Year 1 · Pilot</div>
+                <h3 class="station__title">Foundation &amp; Discovery</h3>
+                <ul class="station__bullets">
+                  <li>Q1 Setup / brand / website / partners</li>
+                  <li>Q2 Pilot workshops / mentorship launch</li>
+                  <li>Q3 Content iteration / impact measurement</li>
+                  <li>Q4 Stage gate · <strong>17 %</strong> target</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="station station--left reveal" data-station="3">
+              <div class="station__dot" aria-hidden="true"></div>
+              <div class="station__card">
+                <div class="station__when">Year 2 · Scale</div>
+                <h3 class="station__title">Scaling &amp; Influencers</h3>
+                <ul class="station__bullets">
+                  <li>40+ active mentors</li>
+                  <li>2 to 3 micro influencers under contract</li>
+                  <li>Parents in Tech programme</li>
+                  <li>+15 to 20 % vs. baseline</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="station station--right station--goal reveal" data-station="4">
+              <div class="station__dot station__dot--lg" aria-hidden="true"></div>
+              <div class="station__card station__card--goal">
+                <div class="station__when">Year 3 · Goal</div>
+                <h3 class="station__title"><span class="grad">+30 %</span> · 19.5 %</h3>
+                <ul class="station__bullets">
+                  <li>19.5 % share of women at enrolment</li>
+                  <li>Programme handover to DHSN</li>
+                  <li>Public impact report</li>
+                  <li>Model scalable to other degrees</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DELIVERABLES ============ -->
+    <section class="section" id="concept">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal">Concept</span>
+          <h2 class="section__title reveal">Seven <em>deliverables.</em></h2>
+        </div>
+
+        <div class="deliverables">
+          <article class="deliv reveal">
+            <div class="deliv__head">
+              <span class="deliv__num">01</span>
+              <span class="deliv__kind">Strategy</span>
+            </div>
+            <h3 class="deliv__title">Strategic Recruitment Plan</h3>
+            <p>Three-year roadmap with stage gates, acquisition of 15 partner schools, and sustainability handover from month 30.</p>
+          </article>
+
+          <article class="deliv reveal">
+            <div class="deliv__head">
+              <span class="deliv__num">02</span>
+              <span class="deliv__kind">Content</span>
+            </div>
+            <h3 class="deliv__title">Campaign Content Calendar</h3>
+            <p>Interactive quarterly calendar built around five thematic pillars.</p>
+            <div class="deliv__tags">
+              <span class="tag">Stories</span>
+              <span class="tag">Career</span>
+              <span class="tag">Community</span>
+              <span class="tag">Skills</span>
+              <span class="tag">Bridge</span>
+            </div>
+          </article>
+
+          <article class="deliv reveal">
+            <div class="deliv__head">
+              <span class="deliv__num">03</span>
+              <span class="deliv__kind">Reach</span>
+            </div>
+            <h3 class="deliv__title">Influencer · Role Model</h3>
+            <p>Three-layer model: Inner Circle (students) · Bridge (alumnae) · Reach (micro influencers).</p>
+            <div class="deliv__layers">
+              <div class="layer"><span>Inner Circle</span><span class="layer__num">5–7</span></div>
+              <div class="layer"><span>Bridge</span><span class="layer__num">3–5</span></div>
+              <div class="layer"><span>Reach</span><span class="layer__num">2–3</span></div>
+            </div>
+          </article>
+
+          <article class="deliv reveal">
+            <div class="deliv__head">
+              <span class="deliv__num">04</span>
+              <span class="deliv__kind">Measurement</span>
+            </div>
+            <h3 class="deliv__title">KPI Funnel Model</h3>
+            <p>Six-stage funnel with target/actual tracking, attribution via UTM, and self-report.</p>
+            <a href="#kpis" class="deliv__link">See the funnel live <span aria-hidden="true">↓</span></a>
+          </article>
+
+          <article class="deliv reveal">
+            <div class="deliv__head">
+              <span class="deliv__num">05</span>
+              <span class="deliv__kind">Experience</span>
+            </div>
+            <h3 class="deliv__title">Digital Twin Day</h3>
+            <p>On-campus immersion day where prospective students shadow a current female student through a real day at DHSN.</p>
+          </article>
+
+          <article class="deliv reveal">
+            <div class="deliv__head">
+              <span class="deliv__num">06</span>
+              <span class="deliv__kind">Multipliers</span>
+            </div>
+            <h3 class="deliv__title">Parents in Tech</h3>
+            <p>Parent-facing programme that activates the strongest multiplier group: information evenings, take-home material, and a Q&amp;A channel.</p>
+          </article>
+
+          <article class="deliv deliv--wide reveal">
+            <div class="deliv__head">
+              <span class="deliv__num">07</span>
+              <span class="deliv__kind">Protection</span>
+            </div>
+            <h3 class="deliv__title">Risk Communication Strategy</h3>
+            <p>Four escalation scenarios with RACI, a statement library, and a 24-hour response matrix.</p>
+            <div class="deliv__tags">
+              <span class="tag tag--risk">Quota accusation</span>
+              <span class="tag tag--risk">Pinkwashing</span>
+              <span class="tag tag--risk">Negative story</span>
+              <span class="tag tag--risk">Partner scandal</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KPI DASHBOARD ============ -->
+    <section class="section section--kpi" id="kpis">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal">KPI Dashboard</span>
+          <h2 class="section__title reveal">How we measure <em>impact.</em></h2>
+        </div>
+
+        <div class="kpi reveal">
+          <div class="kpi__years" role="tablist" aria-label="Year selector">
+            <button class="year-pill" role="tab" data-year="0">Baseline</button>
+            <button class="year-pill" role="tab" data-year="1">Year 1</button>
+            <button class="year-pill" role="tab" data-year="2">Year 2</button>
+            <button class="year-pill is-active" role="tab" data-year="3" aria-selected="true">Year 3</button>
+          </div>
+
+          <div class="kpi__funnel" aria-live="polite">
+            <div class="kpi-row" data-stage="0">
+              <div class="kpi-row__label"><span>Awareness</span><span class="kpi-row__hint">Impressions</span></div>
+              <div class="kpi-row__track"><div class="kpi-row__bar"></div></div>
+              <div class="kpi-row__val mono"></div>
+            </div>
+            <div class="kpi-row" data-stage="1">
+              <div class="kpi-row__label"><span>Interest</span><span class="kpi-row__hint">Engagements</span></div>
+              <div class="kpi-row__track"><div class="kpi-row__bar"></div></div>
+              <div class="kpi-row__val mono"></div>
+            </div>
+            <div class="kpi-row" data-stage="2">
+              <div class="kpi-row__label"><span>Consideration</span><span class="kpi-row__hint">Info-page visits</span></div>
+              <div class="kpi-row__track"><div class="kpi-row__bar"></div></div>
+              <div class="kpi-row__val mono"></div>
+            </div>
+            <div class="kpi-row" data-stage="3">
+              <div class="kpi-row__label"><span>Application</span><span class="kpi-row__hint">Applications</span></div>
+              <div class="kpi-row__track"><div class="kpi-row__bar"></div></div>
+              <div class="kpi-row__val mono"></div>
+            </div>
+            <div class="kpi-row kpi-row--final" data-stage="4">
+              <div class="kpi-row__label"><span>Enrolment</span><span class="kpi-row__hint">Enrolments</span></div>
+              <div class="kpi-row__track"><div class="kpi-row__bar"></div></div>
+              <div class="kpi-row__val mono"></div>
+            </div>
+          </div>
+
+          <div class="kpi__meta">
+            <div class="meta-card">
+              <div class="meta-card__label">Share of women at enrolment</div>
+              <div class="meta-card__value mono" id="metaQuote">19.5 %</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-card__label">vs. baseline</div>
+              <div class="meta-card__value mono" id="metaDelta">+4.5 pp</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-card__label">Conversion Aw → Enr</div>
+              <div class="meta-card__value mono" id="metaConv">0.016 %</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BUDGET + RISK ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="split">
+
+          <div class="split__col">
+            <span class="eyebrow reveal">Budget</span>
+            <h2 class="section__title reveal">€200,000 · <em>36 months</em></h2>
+            <p class="split__lead reveal">Investment across staff, reach, and impact measurement. No single bundle exceeds 40 %.</p>
+
+            <div class="budget" id="budget">
+              <div class="budget-row reveal" data-pct="39"><span class="budget-row__name">Coordinator (50 %)</span><div class="budget-row__track"><div class="budget-row__bar"></div></div><span class="budget-row__amt mono">78k · 39 %</span></div>
+              <div class="budget-row reveal" data-pct="16"><span class="budget-row__name">School outreach</span><div class="budget-row__track"><div class="budget-row__bar"></div></div><span class="budget-row__amt mono">32k · 16 %</span></div>
+              <div class="budget-row reveal" data-pct="14"><span class="budget-row__name">Social media &amp; content</span><div class="budget-row__track"><div class="budget-row__bar"></div></div><span class="budget-row__amt mono">28k · 14 %</span></div>
+              <div class="budget-row reveal" data-pct="9"><span class="budget-row__name">Mentorship</span><div class="budget-row__track"><div class="budget-row__bar"></div></div><span class="budget-row__amt mono">18k · 9 %</span></div>
+              <div class="budget-row reveal" data-pct="7"><span class="budget-row__name">Role model · influencers</span><div class="budget-row__track"><div class="budget-row__bar"></div></div><span class="budget-row__amt mono">14k · 7 %</span></div>
+              <div class="budget-row reveal" data-pct="5"><span class="budget-row__name">Events</span><div class="budget-row__track"><div class="budget-row__bar"></div></div><span class="budget-row__amt mono">10k · 5 %</span></div>
+              <div class="budget-row reveal" data-pct="4"><span class="budget-row__name">Website + dashboard</span><div class="budget-row__track"><div class="budget-row__bar"></div></div><span class="budget-row__amt mono">8k · 4 %</span></div>
+              <div class="budget-row reveal" data-pct="3"><span class="budget-row__name">Evaluation</span><div class="budget-row__track"><div class="budget-row__bar"></div></div><span class="budget-row__amt mono">6k · 3 %</span></div>
+              <div class="budget-row reveal" data-pct="3"><span class="budget-row__name">Risk reserve</span><div class="budget-row__track"><div class="budget-row__bar"></div></div><span class="budget-row__amt mono">6k · 3 %</span></div>
+            </div>
+          </div>
+
+          <div class="split__col">
+            <span class="eyebrow reveal">Risk register</span>
+            <h2 class="section__title reveal">Eight risks. <em>Eight answers.</em></h2>
+            <p class="split__lead reveal">Escalation paths, statement library, and response matrix are ready before launch.</p>
+
+            <ul class="risks" role="list">
+              <li class="risk-row reveal">
+                <span class="sev sev--high">high</span>
+                <div class="risk-row__body">
+                  <div class="risk-row__id mono">R1 · Anti-diversity backlash</div>
+                  <div class="risk-row__act">Statement library, no engagement with trolls</div>
+                </div>
+              </li>
+              <li class="risk-row reveal">
+                <span class="sev sev--med">medium</span>
+                <div class="risk-row__body">
+                  <div class="risk-row__id mono">R2 · Fragile school partnerships</div>
+                  <div class="risk-row__act">Triple pipeline, Saxon Ministry of Education</div>
+                </div>
+              </li>
+              <li class="risk-row reveal">
+                <span class="sev sev--med">medium</span>
+                <div class="risk-row__body">
+                  <div class="risk-row__id mono">R3 · Unclear attribution</div>
+                  <div class="risk-row__act">UTM tracking, self-report, control group</div>
+                </div>
+              </li>
+              <li class="risk-row reveal">
+                <span class="sev sev--low">low</span>
+                <div class="risk-row__body">
+                  <div class="risk-row__id mono">R7 · Practice-partner scandal</div>
+                  <div class="risk-row__act">Diverse partner pool</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow reveal">Team</span>
+          <h2 class="section__title reveal">Who is <em>accountable.</em></h2>
+          <p class="section__lead reveal">
+            Two minds, one idea. Code &amp; Courage is a strategy and communications consultancy focused on societal transformation projects in education and HR.
+          </p>
+        </div>
+
+        <div class="team">
+          <article class="team-card reveal">
+            <div class="team-card__avatar" aria-hidden="true">
+              <svg viewBox="0 0 80 80"><defs><linearGradient id="av1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#7c5cff"/></linearGradient></defs><circle cx="40" cy="40" r="38" fill="url(#av1)" opacity="0.18"/><circle cx="40" cy="32" r="14" fill="url(#av1)" opacity="0.55"/><path d="M14 70 C14 54, 26 48, 40 48 C54 48, 66 54, 66 70 Z" fill="url(#av1)" opacity="0.55"/></svg>
+            </div>
+            <div class="team-card__role mono">Senior Strategy Consultant</div>
+            <h3 class="team-card__name">Project Lead</h3>
+            <ul class="team-card__resp">
+              <li>Theory of Change &amp; strategy</li>
+              <li>PM architecture &amp; governance</li>
+              <li>Budget · KPIs · risk</li>
+            </ul>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-card__avatar" aria-hidden="true">
+              <svg viewBox="0 0 80 80"><defs><linearGradient id="av2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c9b8ff"/><stop offset="100%" stop-color="#d4a574"/></linearGradient></defs><circle cx="40" cy="40" r="38" fill="url(#av2)" opacity="0.18"/><circle cx="40" cy="32" r="14" fill="url(#av2)" opacity="0.6"/><path d="M14 70 C14 54, 26 48, 40 48 C54 48, 66 54, 66 70 Z" fill="url(#av2)" opacity="0.6"/></svg>
+            </div>
+            <div class="team-card__role mono">Senior Campaign Director</div>
+            <h3 class="team-card__name">Creative &amp; Community Lead</h3>
+            <ul class="team-card__resp">
+              <li>Personas &amp; audiences</li>
+              <li>Content &amp; role model strategy</li>
+              <li>Influencer partnerships</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section section--cta">
+      <div class="container cta">
+        <span class="eyebrow reveal">The ask</span>
+        <h2 class="cta__title reveal">We launch on <em>October 1, 2026.</em></h2>
+        <p class="cta__lead reveal">
+          We ask the Diversity Committee to release the first budget tranche (Year 1 · €70k) and to confirm the governance structure. The rest is on us.
+        </p>
+        <a href="#top" class="btn btn--primary btn--lg reveal">
+          Restart the pitch
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="cta__sig mono reveal">Code &amp; Courage · Dresden · 2026</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <span class="footer__logo-mark mono" aria-hidden="true">&lt;/&gt;</span>
+        <span class="footer__claim mono">it-girl · she/her/sudo · 404: stereotypes not found</span>
+      </div>
+      <div class="footer__right">
+        A campaign by DHSN Dresden · concept &amp; execution: <strong>Code &amp; Courage</strong>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SVG noise filter (referenced by .noise) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="noiseFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </svg>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
