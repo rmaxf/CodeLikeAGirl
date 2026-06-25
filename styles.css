@@ -1,89 +1,17 @@
 /* ============================================================
    Code Like Her · DHSN Dresden Campaign Site
+   Design tokens, reset, .mono, .grad, .noise, .cursor-glow,
+   .eyebrow, .badge, .btn live in shared.css (loaded first).
    ============================================================ */
 
-:root {
-  --bg-0: #0a0814;
-  --bg-1: #14101e;
-  --bg-2: #1c1628;
-  --ink: #ece8f5;
-  --ink-2: #b8b0c9;
-  --ink-3: #7a7388;
-  --line: rgba(167, 139, 250, 0.08);
-  --line-2: rgba(167, 139, 250, 0.18);
-
-  --lav-soft: #c9b8ff;
-  --lav: #a78bfa;
-  --violet: #7c5cff;
-  --plum: #6d4cd6;
-  --rose-gold: #d4a574;
-
-  --grad-hot: linear-gradient(135deg, #c9b8ff 0%, #a78bfa 50%, #7c5cff 100%);
-  --grad-soft: linear-gradient(135deg, #c9b8ff 0%, #d4a574 100%);
-
-  --serif: "Fraunces", "Times New Roman", serif;
-  --sans: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-
-  --nav-h: 72px;
-  --radius: 16px;
-  --radius-sm: 10px;
-  --max-w: 1240px;
-
-  --t-fast: 220ms cubic-bezier(.22,.61,.36,1);
-  --t-med: 420ms cubic-bezier(.22,.61,.36,1);
-  --t-slow: 720ms cubic-bezier(.22,.61,.36,1);
-}
-
-* { box-sizing: border-box; }
-*::selection { background: var(--violet); color: #fff; }
-
 html { scroll-behavior: smooth; scroll-padding-top: var(--nav-h); }
-html, body { margin: 0; padding: 0; }
-
-body {
-  font-family: var(--sans);
-  font-size: 16px;
-  line-height: 1.6;
-  color: var(--ink);
-  background:
-    radial-gradient(1200px 800px at 80% -10%, rgba(124, 92, 255, 0.16), transparent 60%),
-    radial-gradient(1000px 700px at -10% 40%, rgba(167, 139, 250, 0.09), transparent 55%),
-    linear-gradient(180deg, var(--bg-0) 0%, var(--bg-1) 50%, var(--bg-0) 100%);
-  background-attachment: fixed;
-  min-height: 100vh;
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-a { color: inherit; text-decoration: none; }
-button { font: inherit; cursor: pointer; }
-em { font-style: italic; }
-ul, ol { margin: 0; padding: 0; list-style: none; }
+body { min-height: 100vh; overflow-x: hidden; }
 
 .container {
   width: 100%;
   max-width: var(--max-w);
   margin: 0 auto;
   padding: 0 32px;
-}
-
-.mono { font-family: var(--mono); letter-spacing: 0.02em; }
-
-/* ===== Global overlays ===== */
-.noise {
-  position: fixed; inset: 0;
-  pointer-events: none;
-  z-index: 200;
-  opacity: 0.04;
-  mix-blend-mode: overlay;
-  background: transparent;
-}
-.noise::before {
-  content: "";
-  position: absolute; inset: -50%;
-  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/></svg>");
 }
 
 .scroll-progress {
@@ -93,23 +21,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   z-index: 300;
   transition: width 80ms linear;
   box-shadow: 0 0 12px rgba(124, 92, 255, 0.5);
-}
-
-.cursor-glow {
-  position: fixed;
-  width: 420px; height: 420px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(167, 139, 250, 0.10) 0%, rgba(124, 92, 255, 0.05) 40%, transparent 70%);
-  pointer-events: none;
-  z-index: 1;
-  transform: translate(-50%, -50%);
-  mix-blend-mode: screen;
-  filter: blur(8px);
-  transition: opacity 300ms ease;
-  opacity: 0;
-}
-@media (hover: hover) and (pointer: fine) {
-  .cursor-glow { opacity: 1; }
 }
 
 /* ============================================================
@@ -185,47 +96,16 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .nav__links a:hover::after { width: 100%; }
 
 .nav__cta { font-size: 14px; padding: 10px 18px; }
+.nav__pitch { font-size: 13px; padding: 8px 14px; }
+.nav__pitch svg { transition: transform var(--t-fast); }
+.nav__pitch:hover svg { transform: translateX(2px); }
 
 @media (max-width: 900px) {
   .nav__links { display: none; }
 }
-
-/* ============================================================
-   Buttons
-   ============================================================ */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 14px 22px;
-  border-radius: 100px;
-  font-weight: 500;
-  font-size: 15px;
-  letter-spacing: -0.005em;
-  transition: transform var(--t-fast), box-shadow var(--t-fast), background var(--t-fast), border-color var(--t-fast);
-  cursor: pointer;
-  border: 1px solid transparent;
-  white-space: nowrap;
+@media (max-width: 560px) {
+  .nav__pitch span { display: none; }
 }
-.btn--primary {
-  color: #0e0820;
-  background: var(--grad-hot);
-  box-shadow: 0 8px 24px -8px rgba(124, 92, 255, 0.55), inset 0 1px 0 rgba(255,255,255,0.3);
-}
-.btn--primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 32px -8px rgba(124, 92, 255, 0.75), inset 0 1px 0 rgba(255,255,255,0.4);
-}
-.btn--ghost {
-  color: var(--ink);
-  border-color: var(--line-2);
-  background: rgba(255,255,255,0.02);
-}
-.btn--ghost:hover {
-  border-color: var(--lav);
-  background: rgba(167, 139, 250, 0.06);
-}
-.btn--lg { padding: 18px 32px; font-size: 17px; }
 
 /* ============================================================
    HERO
@@ -257,17 +137,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 .badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 8px 16px;
-  border-radius: 100px;
-  background: rgba(167, 139, 250, 0.08);
-  border: 1px solid var(--line-2);
-  font-size: 13px;
-  color: var(--ink-2);
   margin-bottom: 32px;
-  backdrop-filter: blur(8px);
 }
 .badge__dot {
   width: 8px; height: 8px;
@@ -407,20 +277,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .section--cta { padding: 160px 0 120px; }
 
 .section__head { max-width: 880px; margin-bottom: 64px; }
-
-.eyebrow {
-  display: inline-block;
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--lav-soft);
-  margin-bottom: 20px;
-  padding: 6px 12px;
-  background: rgba(167, 139, 250, 0.08);
-  border-radius: 4px;
-  border-left: 2px solid var(--lav);
-}
 
 .section__title {
   font-family: var(--serif);
