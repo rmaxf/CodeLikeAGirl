@@ -98,10 +98,10 @@
 
   /* ---------- KPI Dashboard ---------- */
   const kpiData = {
-    0: { label: 'Baseline', stages: [8000, 200, 80, 12, 6], quote: '15.0 %', delta: '0 pp', conv: '0.075 %' },
-    1: { label: 'Year 1',   stages: [50000, 1500, 400, 25, 12], quote: '17.0 %', delta: '+2.0 pp', conv: '0.024 %' },
-    2: { label: 'Year 2',   stages: [120000, 4000, 900, 40, 20], quote: '18.5 %', delta: '+3.5 pp', conv: '0.017 %' },
-    3: { label: 'Year 3',   stages: [180000, 6000, 1400, 55, 28], quote: '19.5 %', delta: '+4.5 pp', conv: '0.016 %' },
+    0: { label: 'Baseline', stages: [8000, 200, 80, 12, 6], quote: '15.2 %', delta: '0 pp', conv: '0.075 %' },
+    1: { label: 'Year 1',   stages: [50000, 1500, 400, 25, 12], quote: '17.0 %', delta: '+1.8 pp', conv: '0.024 %' },
+    2: { label: 'Year 2',   stages: [120000, 4000, 900, 40, 20], quote: '18.5 %', delta: '+3.3 pp', conv: '0.017 %' },
+    3: { label: 'Year 3',   stages: [180000, 6000, 1400, 55, 28], quote: '19.5 %', delta: '+4.3 pp', conv: '0.016 %' },
   };
 
   const yearBtns = document.querySelectorAll('.year-pill');
